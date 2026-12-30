@@ -1,0 +1,1 @@
+{"name":"bla-prototipo","private":true,"version":"0.1.0","type":"module","scripts":{"check":"node --check public/app.js && node --check public/engine.js && node --check public/asr-worker.js && node --check public/sw.js && node --check public/inbox.js","start":"python3 scripts/serve.py","prepare-engine":"python3 scripts/prepare-engine.py"}}

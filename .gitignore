@@ -1,0 +1,28 @@
+# Dipendenze
+node_modules/
+
+# Modelli AI e binari scaricati
+*.wasm
+*.bin
+*.onnx
+*.gguf
+
+# File audio di prova
+*.ogg
+*.opus
+*.mp3
+*.wav
+*.m4a
+
+# Credenziali
+.env
+.env.*
+*.pem
+*.key
+
+# File temporanei
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.log

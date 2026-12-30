@@ -1,0 +1,21 @@
+{
+  "revision": "c2e03f26442ab2e4b9e14c3919a85eede2f86d84",
+  "source": "https://raw.githubusercontent.com/dkaraush/tinyasr/c2e03f26442ab2e4b9e14c3919a85eede2f86d84/",
+  "files": [
+    {
+      "name": "tinyasr.wasm",
+      "sha256": "feaf674f85b66ff80243397f3c10f103d5eef92ffae277490601ea45af2eb0e7",
+      "bytes": 885977
+    },
+    {
+      "name": "en-es-it-pt.tzf.gz",
+      "sha256": "7f2dcfcf16abd076769291aff538afa48ae08697c1ec69b90c7b9896f28b2e20",
+      "bytes": 32201841
+    },
+    {
+      "name": "silero_vad.onnx.gz",
+      "sha256": "4f4fd094f7d05a852d037c5c190c91fd2c0b87047f4f788da63ad7322e7fbc13",
+      "bytes": 1936861
+    }
+  ]
+}
