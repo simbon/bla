@@ -26,3 +26,16 @@ __pycache__/
 .DS_Store
 Thumbs.db
 *.log
+
+# Generated engine assets (keep lock.json and license notices tracked)
+/public/assets/engine/*.gz
+
+# Private project documentation and test recordings
+PROJECT_CONTEXT.md
+bla-prompt-handoff.md
+bla-guida-tecnica*.pdf
+*.aac
+*.flac
+*.oga
+*.webm
+*.mp4
